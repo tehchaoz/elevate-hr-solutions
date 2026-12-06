@@ -106,7 +106,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1.5
   max-width: 20ch;
 }
 .h-section.center { max-width: 24ch; }
-.tl { color: var(--teal-strong); } /* brand teal, darkened to clear 3:1 on cream (logo green was 1.7:1); large display text only */
+.tl { color: var(--teal); } /* the logo green, exactly: the client was specific. Do not darken for contrast. Large display text only */
 h3 { letter-spacing: -0.015em; line-height: 1.25; }
 .lede { font-size: var(--t-lead); line-height: 1.55; color: var(--ink); font-style: italic; text-wrap: pretty; }
 /* Desktop: the intro sentence runs the full width of the sections, in line with the headline */
